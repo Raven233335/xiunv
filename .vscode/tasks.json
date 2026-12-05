@@ -47,6 +47,7 @@
       ]
     },
     {
+<<<<<<< HEAD
       "label": "启动静态服务器(CORS)",
       "type": "shell",
       "command": "pnpm",
@@ -78,6 +79,8 @@
       }
     },
     {
+=======
+>>>>>>> 1b7b314c0c8f51c5bc72d52b2e50e584f5af1588
       "label": "结束任务",
       "command": "echo ${input:terminate}",
       "type": "shell"
